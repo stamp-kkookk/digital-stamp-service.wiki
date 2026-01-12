@@ -1,7 +1,7 @@
 <div align="center">
     <br/>
     <a href="Home">
-        <img src="https://ibb.co/60PDNjm5" width="100%"/>
+        <img src="https://i.ibb.co/YBkfbH3G/Gemini-Generated-Image-9178999178999178-1.png" width="100%"/>
     </a>
     <p><i>"POS 연동 없는 스마트한 리워드 SaaS"</i></p>
 </div>
