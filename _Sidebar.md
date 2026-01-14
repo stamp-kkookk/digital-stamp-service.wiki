@@ -20,11 +20,12 @@
     <li><a href="인프라-구조"> 인프라 구조</a></li>
     <li><a href="UX-Flow"> UX Flow (고객/사장님)</a></li>
 </ul>
-<h1> 💬 소통 </h1>
+<h1> 💬 컨벤션 </h1>
 <ul>
     <li><a href="BE-코드-컨벤션"> 코드 컨벤션</a></li>
-    <li><a href="깃-컨벤션"> 깃 컨벤션</a></li>
+    <li><a href="깃-컨벤션"> 깃 관리 전략</a></li>
     <li><a href="커밋-컨벤션"> 커밋 컨벤션</a></li>
+    
 </ul>
 
 <hr/>
