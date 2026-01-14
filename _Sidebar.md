@@ -12,7 +12,6 @@
 <ul>
     <li><a href="팀원-소개"> 팀원 소개 </a></li>
     <li><a href="팀-문화"> 팀문화 </a></li>
-    <li><a href="https://github.com/stamp-kkookk/digital-stamp-service/blob/main/docs/ONBOARDING.md"> 온보딩 문서 </a><li> 
 </ul>
 
 <h1> 📑 아키텍쳐 </h1>
