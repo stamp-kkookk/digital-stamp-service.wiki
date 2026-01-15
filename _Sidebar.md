@@ -1,8 +1,5 @@
 <div align="center">
     <br/>
-    <a href="Home">
-        <img src="https://i.ibb.co/YBkfbH3G/Gemini-Generated-Image-9178999178999178-1.png" width="100%"/>
-    </a>
     <p><i>"POS 연동 없는 스마트한 리워드 SaaS, 꾸욱!"</i></p>
 </div>
 
@@ -14,18 +11,19 @@
     <li><a href="팀-문화"> 팀문화 </a></li>
 </ul>
 
-<h1> 📑 아키텍쳐 </h1>
-<ul>
-    <li><a href="ERD"> ERD </a></li>
-    <li><a href="인프라-구조"> 인프라 구조</a></li>
-    <li><a href="UX-Flow"> UX Flow (고객/사장님)</a></li>
-</ul>
 <h1> 💬 컨벤션 </h1>
 <ul>
     <li><a href="깃-컨벤션"> 깃 관리 전략</a></li>
     <li><a href="커밋-컨벤션"> 커밋 컨벤션</a></li>
     <li><a href="BE-코드-컨벤션"> 코드 컨벤션</a></li>
 </ul>
+
+<!-- <h1> 📑 아키텍쳐 </h1>
+<ul>
+    <li><a href="ERD"> ERD </a></li>
+    <li><a href="인프라-구조"> 인프라 구조</a></li>
+    <li><a href="UX-Flow"> UX Flow (고객/사장님)</a></li>
+</ul> -->
 
 <hr/>
 
