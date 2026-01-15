@@ -67,6 +67,11 @@ ex) Claude에게 먼저 여러 가지 설계 옵션과 장단점을 검토하게
 
 > ex) debug-issue.md : 에러 로그 기반 원인 추적 + 재현 스텝 + 해결책
 
+### 7. Skills를 적극적으로 사용하기
+- Frontend Design (공식 프론트엔드 디자인 보조 스킬)
+- Spring Boot Engineer (by Jeffallan) – Spring 전문 개발자 스킬
+- Superpowers (by obra) – 개발 워크플로우 향상 툴킷
+
 ## Frontend 컨벤션 고도화
 
 ### 1. UI 구현 프롬프트는 설계정보가 70%
