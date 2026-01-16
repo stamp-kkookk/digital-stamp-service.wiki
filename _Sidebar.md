@@ -19,12 +19,10 @@
     <li><a href="AI-컨벤션"> AI 컨벤션</a></li>
 </ul>
 
-<!-- <h1> 📑 아키텍쳐 </h1>
+<h1> 📑 아키텍쳐 </h1>
 <ul>
     <li><a href="ERD"> ERD </a></li>
-    <li><a href="인프라-구조"> 인프라 구조</a></li>
-    <li><a href="UX-Flow"> UX Flow (고객/사장님)</a></li>
-</ul> -->
+</ul> 
 
 <h1> 📚 주간회의 </h1>
 <ul>
