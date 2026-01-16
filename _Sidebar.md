@@ -1,6 +1,5 @@
 <div align="center">
     <p><i>"POS 연동 없는 스마트한 리워드 SaaS, 꾸욱!"</i></p>
-    <br/>
 <img width="1200" height="100" alt="스크린샷 2026-01-16 오후 8 04 10" src="https://github.com/user-attachments/assets/d4353cfa-48ca-4364-acd6-a9de8d3a0400" />
 </div>
 
