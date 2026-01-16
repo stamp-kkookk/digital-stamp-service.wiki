@@ -2,9 +2,6 @@
     <img width="1200" height="100" alt="스크린샷 2026-01-16 오후 8 04 10" src="https://github.com/user-attachments/assets/d4353cfa-48ca-4364-acd6-a9de8d3a0400" />
     <p><i>"POS 연동 없는 스마트한 리워드 SaaS, 꾸욱!"</i></p>
 </div>
-
-<hr/>
-
 <h1> 🫂 팀 소개 </h1>
 <ul>
     <li><a href="팀원-소개"> 팀원 소개 </a></li>
@@ -28,9 +25,6 @@
 <ul>
     <li><a href="주간회의-1"> 2025-01-17 주간회의 </a></li>
 </ul>
-
-<hr/>
-
 <div align="center">
    <sub><b>Zet Team © 2026</b></sub>
 </div>
