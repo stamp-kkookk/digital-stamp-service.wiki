@@ -23,7 +23,7 @@
 
 <h1> AI 사용 </h1>
 <ul>
-    <li><a href="frontend-command-guidline"> Frontend Command 가이드라인 </a></li>
+    <li><a href="프론트엔드-Command-사용-가이드"> Frontend Command 가이드라인 </a></li>
 </ul> 
 
 <h1> 📚 주간회의 </h1>
