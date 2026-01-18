@@ -21,6 +21,11 @@
     <li><a href="ERD"> ERD </a></li>
 </ul> 
 
+<h1> AI 사용 </h1>
+<ul>
+    <li><a href="frontend-command-guidline"> Frontend Command 가이드라인 </a></li>
+</ul> 
+
 <h1> 📚 주간회의 </h1>
 <ul>
     <li><a href="주간회의-1"> 2025-01-17 주간회의 </a></li>
