@@ -21,7 +21,7 @@
     <li><a href="ERD"> ERD </a></li>
 </ul> 
 
-<h1> AI 사용 </h1>
+<h1> 🤖 AI 사용 </h1>
 <ul>
     <li><a href="프론트엔드-Command-사용-가이드"> Frontend Command 가이드라인 </a></li>
     <li><a href="백엔드-Command-사용-가이드"> Backend Command 가이드라인 </a></li>
