@@ -25,6 +25,7 @@
 <ul>
     <li><a href="프론트엔드-Command-사용-가이드"> Frontend Command 가이드라인 </a></li>
     <li><a href="백엔드-Command-사용-가이드"> Backend Command 가이드라인 </a></li>
+    <li><a href="https://github.com/stamp-kkookk/digital-stamp-service/wiki/%EA%BE%B8%EC%9A%B1-Claude-Skill-%EC%A0%81%EC%9A%A9%EA%B8%B0"> Claude Skills 도입기 </a></li>
 </ul> 
 
 <h1> 📚 주간회의 </h1>
