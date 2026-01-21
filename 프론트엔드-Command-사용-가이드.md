@@ -117,7 +117,7 @@ UI 참고: ./mocks/stampcard-item.png
 
 ## Tips
 
-1. **목 디자인 이미지**: 로컬 경로로 전달 (예: `./mocks/screen.png`)
+1. **목 디자인 이미지**: 로컬 경로로 전달 (예: `./mocks/screen.png`, https://kkookk-mock-ui.vercel.app/ 에서 캡처할 것!)
 2. **API 미확정 시**: "백엔드 병행 개발"로 표기하면 인터페이스 초안을 제안함
 3. **피처 시작은 `/fe-feature`부터**: 전체 구조를 먼저 잡고 세부 구현으로 들어가기
 4. **컨텍스트 리셋**: 큰 피처는 단계별로 `/clear` 후 진행 권장
