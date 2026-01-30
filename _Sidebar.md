@@ -33,6 +33,7 @@
 <h1> 📚 주간회의 </h1>
 <ul>
     <li><a href="주간회의-1"> 2025-01-17 주간회의 </a></li>
+    <li><a href="주간회의-2"> 2025-01-30 주간회의 </a></li>
 </ul>
 <div align="center">
    <sub><b>Zet Team © 2026</b></sub>
