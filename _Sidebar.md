@@ -25,8 +25,9 @@
 
 <h1> 🤖 AI 사용 </h1>
 <ul>
-    <li><a href="https://github.com/stamp-kkookk/digital-stamp-service/wiki/Frontend-CLAUDE-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8"> Frontend Claude 가이드라인 </a></li>
-    <li><a href="백엔드-Command-사용-가이드"> Backend Command 가이드라인 </a></li>
+    <li><a href="프롬프트-가이드라인"> 프롬프트 가이드라인 </a></li>
+    <li><a href="https://github.com/stamp-kkookk/digital-stamp-service/wiki/Frontend-CLAUDE-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8"> (이전 버전)Frontend Claude 가이드라인 </a></li>
+    <li><a href="백엔드-Command-사용-가이드"> (이전버전)Backend Command 가이드라인 </a></li>
     <li><a href="https://github.com/stamp-kkookk/digital-stamp-service/wiki/%EA%BE%B8%EC%9A%B1-Claude-Skill-%EC%A0%81%EC%9A%A9%EA%B8%B0"> Claude Skills 도입기 </a></li>
 </ul> 
 
