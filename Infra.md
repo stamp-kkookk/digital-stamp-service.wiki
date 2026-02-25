@@ -5,7 +5,7 @@
 
 ## CI / CD 구조
 
-<img width="1736" height="1099" alt="image" src="https://github.com/user-attachments/assets/4aad2f74-44d8-46a0-8826-cb99c977f305" />
+<img width="1707" height="941" alt="image" src="https://github.com/user-attachments/assets/4b4248fd-d28f-41d7-a2bd-86fc64e67fe4" />
 
 
 ## 모니터링 구조
