@@ -21,6 +21,7 @@
 <ul>
     <li><a href="ERD"> ERD </a></li>
     <li><a href="User Flow"> 사용자 Flow </a></li>
+    <li><a href="Infra"> 인프라 </a></li>
 </ul> 
 
 <h1> 🤖 AI 사용 </h1>
