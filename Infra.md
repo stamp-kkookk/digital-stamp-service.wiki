@@ -12,4 +12,4 @@
 
 ## 모니터링 구조
 
-<img width="2048" height="586" alt="image" src="https://github.com/user-attachments/assets/0c2bd1fe-1ce4-446f-8828-3924254646f0" />
+<img width="889" height="606" alt="image" src="https://github.com/user-attachments/assets/f6916331-b488-4379-a407-9c04dbd5d414" />
