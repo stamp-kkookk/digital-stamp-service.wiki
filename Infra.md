@@ -1,11 +1,12 @@
 ## 전체 인프라 구조
 
-<img width="1900" height="1006" alt="image" src="https://github.com/user-attachments/assets/d5a6830b-477a-48f7-8caa-a07a214d482a" />
+<img width="889" height="606" alt="image" src="https://github.com/user-attachments/assets/d5a6830b-477a-48f7-8caa-a07a214d482a" />
 
 
 ## CI / CD 구조
 
-<img width="1707" height="941" alt="image" src="https://github.com/user-attachments/assets/4b4248fd-d28f-41d7-a2bd-86fc64e67fe4" />
+<img width="889" height="606" alt="image" src="https://github.com/user-attachments/assets/0dfdce66-484b-4a25-84df-6e2d2bb81c93" />
+
 
 
 ## 모니터링 구조
