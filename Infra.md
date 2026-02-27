@@ -5,7 +5,8 @@
 
 ## CI / CD 구조
 
-<img width="889" height="606" alt="image" src="https://github.com/user-attachments/assets/0dfdce66-484b-4a25-84df-6e2d2bb81c93" />
+<img width="889" height="606" alt="image" src="https://github.com/user-attachments/assets/1f59060f-0354-441e-87ea-8c8a6880b136" />
+
 
 
 
